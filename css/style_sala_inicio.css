@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+        /*HEADER*/
+header{
+        /*tipografia*/
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+        /*posición*/
+    height: 100px;
+    background-color: #6D16D6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}nav{
+    display: flex;
+    gap: 30px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    align-items: center;
+
+}nav a{
+    transition: all 0.3s ease;
+    color: #000000;
+    font-size: 20px;
+}body{
+    background-color: #000000;
+
+}.header{
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+
+}
+        /*RECIVIDOR*/
+.recibidor{
+    background-image: url(/assets/imagenes/otros/fondo.png);
+    height: 100vh;
+    background-blend-mode: multiply;
+        /*imagen*/
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+        /*posición*/
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+        /*tipografias*/
+    font-family: "Darumadrop One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #9D49DD;
+}#nosotros{
+        /*estilo*/
+    color: #9D49DD;
+        /*tipografia*/
+    font-family: "Darumadrop One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+        /*posición*/
+    text-align: center;
+    margin: 20px;
+}#productos{
+        /*estilo*/
+    color: #9D49DD;
+        /*tipografia*/
+    font-family: "Darumadrop One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+
+    margin: 20px;
+}#caracteristicas{
+        /*estilo*/
+    color: #9D49DD;
+        /*tipografia*/
+    font-family: "Darumadrop One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+        /*posición*/
+    text-align: center;
+    margin: 20px;
+}.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+}.contenedor{
+    background-color: #9D49DD;
+    border-radius: 20px;
+    width: 300px;
+    max-width: 100%;
+    padding-bottom: 40px; /* espacio para el botón */
+        /*transcición*/
+    transition: all 0.5s ease;
+      position: relative; /* referencia para el botón */
+    padding-bottom: 60px; 
+    color: #000000;
+    font-size: 20px;
+}
+p{
+    padding: 20px;
+    margin: 20px;
+}
+        /*IMAGENES*/
+.logo{
+    height: 100px;
+    width: 100px;
+}
+        /*TRANCICIONES*/
+nav a:hover{
+    transform: translateY(-5px) scale(120%) ;
+    color: #FD5151;
+}footer a:hover{
+    transform: translateY(-5px) scale(120%) ;
+    color: #FD5151;
+}
+.boton:hover{
+    transform: scale(1.5); 
+    background-color: #FD5151;
+
+    border-radius: 50px;
+
+}.contenedor:hover{
+    transform: scale(1.1);
+}.compra:hover{
+    transform: scale(110%) translateY(-2px);
+    background-color: #E81133;
+}
+        /*ETIQUETAS COMUNES*/
+h1{
+    font-size: 100px;
+}a{
+    text-decoration: none;
+}     
+/*OTRAS*/
+.boton{
+        /*tipografia*/
+    font-family: "Darumadrop One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+        /*estilo*/
+    background-color: #9D49DD;
+    transition: all 0.6s ease;
+    border-radius: 10px;
+    font-size: 30px;
+}.link{
+    padding: 20px;
+    color: #000000;
+}.contenedor img{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin: 10px auto;
+    border-radius: 20px;
+}.compra{
+    margin-left: auto; /* lo empuja a la derecha */
+    margin-right: 10px;
+    margin-bottom: 10px;
+    margin-top: auto; /* lo empuja hacia abajo */
+    background-color: #7700ff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 12px;
+    font-family: "Darumadrop One", sans-serif;
+    font-size: 25px;
+    font-style: normal;
+    transition: all 0.8s ease;
+}footer{
+    background-color: #6D16D6;
+    display: flex;
+    gap: 30px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    align-items: center;
+
+}footer a{
+    transition: all 0.3s ease;
+    color: #000000;
+    font-size: 20px;
+}
